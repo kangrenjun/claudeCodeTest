@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start:*)",
+      "Bash(cd \"D:/code/1.claude-code/todo-app\" && npm start)",
+      "WebSearch",
+      "Bash(npx skills:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}

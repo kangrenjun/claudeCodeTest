@@ -1,0 +1,13 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "待办事项应用",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": ["todo", "html", "css", "javascript"],
+  "author": "",
+  "license": "MIT"
+}
